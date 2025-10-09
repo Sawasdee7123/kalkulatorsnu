@@ -12,11 +12,11 @@ const withAnalyzer = withBundleAnalyzer({
 const nextConfig: NextConfig = {
   async redirects() {
     return [
-      // Force non‑www canonical
+      // Force non-www canonical
       {
         source: "/:path*",
-        has: [{ type: "host", value: "www.mysleepcalculator.net" }],
-        destination: "https://mysleepcalculator.net/:path*",
+        has: [{ type: "host", value: "www.kalkulatorsnu.com" }],
+        destination: "https://kalkulatorsnu.com/:path*",
         permanent: true,
       },
       // Collapse /index to /

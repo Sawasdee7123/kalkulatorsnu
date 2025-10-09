@@ -32,7 +32,7 @@ export default function CookieConsentBanner() {
     <div
       role="dialog"
       aria-live="polite"
-      aria-label="Cookie usage notice"
+      aria-label="Powiadomienie o użyciu plików cookie"
       style={{
         position: 'fixed',
         bottom: 0,
@@ -50,14 +50,15 @@ export default function CookieConsentBanner() {
       }}
     >
       <span style={{ fontSize: '0.9rem', color: '#fff', marginRight: '0.7rem', flex: 1 }}>
-        We use our own and third-party cookies to analyze traffic and display relevant ads. By clicking "Accept", you consent to their use. See our{' '}
-        <a href="/privacy-policy" style={{ color: '#f4d35e', textDecoration: 'underline' }}>
-          Privacy Policy
+        Używamy własnych i zewnętrznych plików cookie do analizy ruchu oraz wyświetlania odpowiednich reklam.
+        Klikając „Akceptuję”, wyrażasz zgodę na ich użycie. Zobacz naszą{' '}
+        <a href="/polityka-prywatnosci" style={{ color: '#f4d35e', textDecoration: 'underline' }}>
+          Politykę prywatności
         </a>.
       </span>
       <button
         onClick={handleAccept}
-        aria-label="Accept cookies"
+        aria-label="Akceptuj pliki cookie"
         style={{
           margin: '0 0.5rem',
           padding: '0.5rem 1.1rem',
@@ -70,11 +71,11 @@ export default function CookieConsentBanner() {
           boxShadow: '0 2px 12px rgba(244,211,94,0.18)'
         }}
       >
-        Accept
+        Akceptuję
       </button>
       <button
         onClick={handleClose}
-        aria-label="Close"
+        aria-label="Zamknij"
         style={{
           background: 'transparent',
           color: '#f4d35e',

@@ -12,25 +12,25 @@ import ReturnButton from '@/app/components/ReturnButton';
 const aboutPageSchema = {
   "@context": "https://schema.org",
   "@type": "AboutPage",
-  "name": "About Us",
-  "url": "https://mysleepcalculator.net/about",
-  "description": "Meet the team behind the Sleep Calculator. Learn why we created this free tool and how it can help you improve your sleep.",
-  "inLanguage": "en",
+  "name": "O nas",
+  "url": "https://kalkulatorsnu.com/about",
+  "description": "Poznaj zespół stojący za Kalkulatorem Snu. Dowiedz się, dlaczego stworzyliśmy to darmowe narzędzie i jak może ono pomóc Ci poprawić jakość snu.",
+  "inLanguage": "pl",
   "mainEntity": {
     "@type": "WebSite",
-    "name": "Sleep Calculator",
-    "url": "https://mysleepcalculator.net/",
-    "inLanguage": "en",
+    "name": "Kalkulator Snu",
+    "url": "https://kalkulatorsnu.com/",
+    "inLanguage": "pl",
     "creator": {
       "@type": "Person",
-      "name": "Sleep Calculator Team"
+      "name": "Zespół Kalkulatora Snu"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Sleep Calculator",
+      "name": "Kalkulator Snu",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://mysleepcalculator.net/logo.png"
+        "url": "https://kalkulatorsnu.com/logo.png"
       }
     }
   }
@@ -56,32 +56,33 @@ export default function AboutContent() {
 
       <main className="main-style" aria-label="About Us Content">
         <h1>
-          About Us
+          O nas
         </h1>
 
         <p>
-          The <strong>Sleep Calculator</strong> was created with a simple goal:
-          helping you wake up feeling refreshed. Often, it's not about sleeping more hours,
-          it's about waking up at the right point in your sleep cycle.
+          <strong>Kalkulator Snu</strong> został stworzony z prostym celem:
+          pomóc Ci budzić się wypoczętym. Często nie chodzi o to, by spać dłużej,
+          lecz o to, by obudzić się w odpowiednim momencie cyklu snu.
         </p>
 
         <p>
-          This tool is for anyone who wants to improve their rest; students, professionals,
-          parents, or anyone looking to optimize their sleep routine in a quick and free way.
+          To narzędzie jest przeznaczone dla każdego, kto chce poprawić swój odpoczynek —
+          studentów, profesjonalistów, rodziców czy po prostu osób, które chcą w szybki i darmowy sposób
+          zoptymalizować swoją rutynę snu.
         </p>
 
         <p>
-          This project was developed by an independent entrepreneur passionate about wellness and technology.
-          Our mission is to offer practical, no-cost tools that can truly improve your day-to-day life.
+          Projekt został opracowany przez niezależnego przedsiębiorcę z pasją do technologii i dobrego samopoczucia.
+          Naszą misją jest oferowanie praktycznych, bezpłatnych narzędzi, które mogą realnie poprawić codzienne życie.
         </p>
 
         <p>
-          The calculator is based on average human sleep cycle data (~90 minutes per cycle).
-          While everyone is different, this tool provides a great foundation to plan your sleep schedule.
+          Kalkulator opiera się na danych dotyczących przeciętnego ludzkiego cyklu snu (~90 minut na cykl).
+          Choć każdy z nas jest inny, to narzędzie stanowi doskonałą bazę do planowania swojego harmonogramu snu.
         </p>
 
         <p>
-          Try it out and start improving your rest today.{' '}
+          Wypróbuj go i zacznij poprawiać jakość swojego odpoczynku już dziś.{' '}
         </p>
 
         <ReturnButton />
@@ -90,4 +91,3 @@ export default function AboutContent() {
     </Fragment>
   );
 }
-

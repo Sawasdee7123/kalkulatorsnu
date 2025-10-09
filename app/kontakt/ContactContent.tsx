@@ -5,29 +5,29 @@
 import Link from 'next/link';
 import { Fragment } from 'react';
 
-// Structured data for SEO: FAQPage schema (Schema.org)
+// Structured data for SEO: ContactPage schema (Schema.org)
 const contactSchema = {
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  "name": "Contact",
-  "url": "https://mysleepcalculator.net/contact",
-  "about": "Contact page for the Sleep Calculator project",
-  "inLanguage": "en",
+  "name": "Kontakt",
+  "url": "https://kalkulatorsnu.com/kontakt",
+  "about": "Strona kontaktowa projektu Kalkulator Snu",
+  "inLanguage": "pl",
   "mainEntity": {
     "@type": "Organization",
-    "name": "Sleep Calculator",
-    "url": "https://mysleepcalculator.net/",
+    "name": "Kalkulator Snu",
+    "url": "https://kalkulatorsnu.com/",
     "contactPoint": {
       "@type": "ContactPoint",
-      "email": "info@mysleepcalculator.net",
+      "email": "info@kalkulatorsnu.com",
       "contactType": "Customer Support",
-      "availableLanguage": ["es", "en"]
+      "availableLanguage": ["pl", "en", "es"]
     }
   }
 };
 
 /**
- * Main content for the Contact page.
+ * Main content for the Contact page (Polish).
  * - Provides a way for users to reach out via email.
  * - Displays contact instructions and reassurance.
  * - Injects Schema.org ContactPage structured data.
@@ -43,26 +43,26 @@ export default function ContactContent() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(contactSchema) }}
       />
 
-      <main className="main-style" aria-label="Contact page for the Sleep Calculator">
-        <h1>Get in Touch</h1>
+      <main className="main-style" aria-label="Strona kontaktowa Kalkulator Snu">
+        <h1>Skontaktuj się z nami</h1>
 
         <p>
-          Have questions, feedback, or suggestions? We'd love to hear from you.
+          Masz pytania, opinie lub sugestie? Chętnie je poznamy.
         </p>
 
         <p>
-          You can email us directly at:{' '}
+          Napisz do nas bezpośrednio na adres:{' '}
           <a
-            href="mailto:info@mysleepcalculator.net"
+            href="mailto:info@kalkulatorsnu.com"
             className="email-link"
-            aria-label="Send email to info@mysleepcalculator.net"
+            aria-label="Wyślij e-mail na info@kalkulatorsnu.com"
           >
-            info@mysleepcalculator.net
+            info@kalkulatorsnu.com
           </a>
         </p>
 
         <p>
-          We usually respond within 48 hours.
+          Zwykle odpowiadamy w ciągu 48 godzin.
         </p>
       </main>
 

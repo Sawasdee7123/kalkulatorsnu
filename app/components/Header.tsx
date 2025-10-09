@@ -6,12 +6,11 @@ import { useEffect } from 'react';
 import styles from '../page.module.css';
 import LanguageSwitcher from './LanguageSwitcher';
 
-
 const NAV_LINKS = [
-  { href: '/', label: 'Calculator' },
-  { href: '/learn-to-sleep-better', label: 'Learn to Sleep Better' },
-  { href: '/embed-sleep-calculator', label: 'Add the Calculator to Your Site' },
-  { href: '/about', label: 'About Us' },
+  { href: '/', label: 'Kalkulator' },
+  { href: '/jak-lepiej-spac', label: 'Jak lepiej spać' },
+  { href: '/dodaj-kalkulator-na-swoja-strone', label: 'Dodaj kalkulator na swoją stronę' },
+  { href: '/about', label: 'O nas' },
 ];
 
 export default function Header() {
@@ -38,20 +37,20 @@ export default function Header() {
     <div style={{ position: 'relative' }}>
       <header className={styles.headerWrapper}>
         <div className={styles.brandContainer}>
-          <Link href="/" className={styles.logoLink} aria-label="Go to homepage">
+          <Link href="/" className={styles.logoLink} aria-label="Przejdź do strony głównej">
             <Image
               src="/logo.png"
-              alt="Sleep Calculator Logo"
+              alt="Logo Kalkulator Snu"
               width={96}
               height={96}
               priority
               className={styles.logo}
             />
-            <span className={styles.title}>Sleep Calculator</span>
+            <span className={styles.title}>Kalkulator Snu</span>
           </Link>
         </div>
 
-        <nav className={styles.navbar} aria-label="Main navigation">
+        <nav className={styles.navbar} aria-label="Nawigacja główna">
           <div className={styles.navWithLang}>
             <ul className={styles.navLinks}>
               {NAV_LINKS.map(link => {
@@ -80,7 +79,6 @@ export default function Header() {
           </div>
 
           <div style={{ display: 'flex', alignItems: 'center', marginLeft: 'auto', marginRight: '1rem' }}>
-
             <button
               className={styles.mobileMenuButton}
               aria-label="Menu"
@@ -112,7 +110,6 @@ export default function Header() {
               })}
             </ul>
           )}
-
         </nav>
       </header>
     </div>

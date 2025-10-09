@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Host
-Host: https://mysleepcalculator.net
+Host: https://kalkulatorsnu.com
 
 # Sitemaps
-Sitemap: https://mysleepcalculator.net/sitemap.xml
+Sitemap: https://kalkulatorsnu.com/sitemap.xml

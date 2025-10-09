@@ -1,15 +1,15 @@
-# Security Policy
+# Polityka Bezpieczeństwa
 
-## Vulnerability Reporting
+## Zgłaszanie Luk w Zabezpieczeniach
 
-If you discover a security vulnerability in this project, please report it responsibly by following these steps:
+Jeśli odkryjesz lukę w zabezpieczeniach w tym projekcie, zgłoś ją w sposób odpowiedzialny, postępując zgodnie z poniższymi krokami:
 
-1. Do not publicly disclose vulnerability details in an *Issue*.
-2. Contact the repository maintainer directly through an *Issue* marked as "Security" or via private message (if available on GitHub).
-3. Provide a detailed description of the issue, including step-by-step reproduction instructions.
+1. Nie ujawniaj publicznie szczegółów luki w *Issue*.
+2. Skontaktuj się bezpośrednio z opiekunem repozytorium poprzez *Issue* oznaczone jako „Security” lub za pośrednictwem prywatnej wiadomości (jeśli dostępna na GitHubie).
+3. Podaj szczegółowy opis problemu, w tym kroki umożliwiające jego odtworzenie.
 
-We are committed to investigating and resolving any security reports as quickly as possible to protect our users.
+Zobowiązujemy się do jak najszybszego zbadania i rozwiązania wszystkich zgłoszeń dotyczących bezpieczeństwa, aby chronić naszych użytkowników.
 
 ---
 
-**Thank you for helping keep the community safe!**
+**Dziękujemy za pomoc w utrzymaniu bezpieczeństwa naszej społeczności!**

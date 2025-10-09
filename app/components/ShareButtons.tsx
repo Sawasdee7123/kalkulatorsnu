@@ -1,20 +1,24 @@
-// Instructs Next.js to render this component on the client side (enables interactivity, state, effects, etc.)
 'use client';
 
-// React hook for local component state (for showing the "copied" message)
+import Link from 'next/link';
+
+/**
+ * Share buttons for PL site.
+ * - Public-facing text is localized to Polish.
+ * - Comments and internal explanations remain in English.
+ */
+
 import { useState } from 'react';
-// Social network icons from react-icons library
 import { FaWhatsapp, FaTelegramPlane, FaFacebookF, FaLink } from 'react-icons/fa';
 import { SiX } from 'react-icons/si';  // Twitter X logo
 import { ReactNode } from 'react';
-// Custom analytics event tracker for Google Analytics
 import { trackEvent } from './Analytics';
 
-// The URL to share (your site homepage)
-const SHARE_URL = 'https://mysleepcalculator.net';
+// The URL to share (Polish site homepage)
+const SHARE_URL = 'https://kalkulatorsnu.com';
 // Pre-encoded values for including in share links
 const encodedUrl = encodeURIComponent(SHARE_URL);
-const encodedText = encodeURIComponent('Calculate your sleep cycles here!');
+const encodedText = encodeURIComponent('Oblicz swoje cykle snu tutaj!');
 
 /**
  * ShareButtons component
@@ -35,17 +39,16 @@ export default function ShareButtons() {
     } catch (error) {
       // Fallback: prompt user to manually copy if clipboard API fails
       window.prompt(
-        'Could not copy automatically. Please copy the link manually:',
+        'Nie można było skopiować automatycznie. Skopiuj link ręcznie:',
         SHARE_URL
       );
     }
   };
 
-
   return (
     <div style={{ marginTop: '1rem', textAlign: 'center', position: 'relative' }}>
       <p style={{ marginBottom: '0.8rem', fontWeight: 'bold', fontSize: '1rem' }}>
-        Help others sleep better by sharing:
+        Pomóż innym lepiej spać — udostępnij:
       </p>
 
       {/* Social and copy buttons */}
@@ -58,8 +61,8 @@ export default function ShareButtons() {
           rel="noopener noreferrer"
           icon={<FaWhatsapp />}
           hoverColor="#25D366"
-          title="Share on WhatsApp"
-          aria-label="Share on WhatsApp"
+          title="Udostępnij na WhatsApp"
+          aria-label="Udostępnij na WhatsApp"
           onClick={() => trackEvent('share', 'share_click', 'WhatsApp')}
         />
 
@@ -70,8 +73,8 @@ export default function ShareButtons() {
           rel="noopener noreferrer"
           icon={<FaTelegramPlane />}
           hoverColor="#0088cc"
-          title="Share on Telegram"
-          aria-label="Share on Telegram"
+          title="Udostępnij na Telegramie"
+          aria-label="Udostępnij na Telegramie"
           onClick={() => trackEvent('share', 'share_click', 'Telegram')}
         />
 
@@ -82,8 +85,8 @@ export default function ShareButtons() {
           rel="noopener noreferrer"
           icon={<SiX />}
           hoverColor="#000000"
-          title="Share on X"
-          aria-label="Share on X"
+          title="Udostępnij na X"
+          aria-label="Udostępnij na X"
           onClick={() => trackEvent('share', 'share_click', 'X')}
         />
 
@@ -94,15 +97,15 @@ export default function ShareButtons() {
           rel="noopener noreferrer"
           icon={<FaFacebookF />}
           hoverColor="#3b5998"
-          title="Share on Facebook"
-          aria-label="Share on Facebook"
+          title="Udostępnij na Facebooku"
+          aria-label="Udostępnij na Facebooku"
           onClick={() => trackEvent('share', 'share_click', 'Facebook')}
         />
 
         {/* Copy Link */}
         <button
-          title="Copy link"
-          aria-label="Copy link"
+          title="Kopiuj link"
+          aria-label="Kopiuj link"
           onClick={() => {
             handleCopy();
             trackEvent('share', 'share_click', 'CopyLink');
@@ -122,7 +125,7 @@ export default function ShareButtons() {
       {/* Popup message when link is copied */}
       {copied && (
         <div style={popupStyle} role="status" aria-live="polite">
-          Link copied!
+          Link skopiowany!
         </div>
       )}
     </div>
@@ -175,7 +178,6 @@ function ShareLink({
   );
 }
 
-
 // Common button style for all share buttons
 const buttonStyle = {
   padding: '0.6rem',
@@ -187,7 +189,7 @@ const buttonStyle = {
   display: 'flex',
   alignItems: 'center',
   justifyContent: 'center',
-};
+} as const;
 
 // Style for the "link copied" popup notification
 const popupStyle: React.CSSProperties = {

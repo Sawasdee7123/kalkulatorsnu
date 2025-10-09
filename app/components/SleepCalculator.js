@@ -28,12 +28,12 @@ function formatTime(date) {
 // Hours, minutes, and period options for the time picker dropdowns
 const hours = Array.from({ length: 12 }, (_, i) => pad(i + 1));
 const minutes = Array.from({ length: 60 }, (_, i) => pad(i));
-const periods = ["AM", "PM"];
+const periods = ["AM", "PM"]; // kept as AM/PM for 12-hour format UI
 
 // Calculator modes: waking up or going to bed
 const MODES = [
-  { key: "wake", label: "Wake Up" },
-  { key: "sleep", label: "Go to Bed" }
+  { key: "wake", label: "Pobudka" },      // "Wake Up"
+  { key: "sleep", label: "Pójść spać" }   // "Go to Bed"
 ];
 
 /**
@@ -108,22 +108,22 @@ export default function SleepCalculator({ showAttribution = false }) {
     top: 0
   };
 
-  // Texts for headings and helper info
+  // Texts for headings and helper info (Polish UI strings)
   const headings = {
-    wake: "When to Go to Bed",
-    sleep: "When to Wake Up"
+    wake: "O której pójść spać",
+    sleep: "O której wstać"
   };
   const infoLines = {
     wake: [
-      "The average time to fall asleep is about 15 minutes.",
-      `To wake up at ${resultTime}, you should go to bed at one of these times:`
+      "Średni czas zasypiania to około 15 minut.",
+      `Aby obudzić się o ${resultTime}, idź spać o jednej z tych godzin:`
     ],
     sleep: [
-      "The average time to fall asleep is about 15 minutes.",
-      `Going to bed at ${resultTime}, you could wake up at one of these times:`
+      "Średni czas zasypiania to około 15 minut.",
+      `Kładąc się spać o ${resultTime}, możesz obudzić się o jednej z tych godzin:`
     ]
   };
-  const bottomLine = "Good rest consists of 5-6 complete sleep cycles.";
+  const bottomLine = "Dobry wypoczynek to 5–6 pełnych cykli snu.";
 
   // Indices for which times to highlight (typically first two, e.g. best options)
   const suggestedIdx = [0, 1];
@@ -159,7 +159,7 @@ export default function SleepCalculator({ showAttribution = false }) {
           textAlign: "center",
           letterSpacing: "0.3px"
         }}>
-          What time do you want to...?
+          O której chcesz...?
         </div>
         {/* Mode Toggle Chips */}
         <div style={{
@@ -175,7 +175,7 @@ export default function SleepCalculator({ showAttribution = false }) {
               key={opt.key}
               type="button"
               aria-pressed={mode === opt.key}
-              aria-label={`Select mode: ${opt.label}`}
+              aria-label={`Wybierz tryb: ${opt.label}`}
               onClick={() => {
                 setMode(opt.key);
                 if (opt.key === "wake") {
@@ -241,7 +241,7 @@ export default function SleepCalculator({ showAttribution = false }) {
         >
           {/* Visually hidden labels for accessibility */}
           <label htmlFor="hour" style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', overflow: 'hidden' }}>
-            Hour
+            Godzina
           </label>
           <select
             id="hour"
@@ -281,7 +281,7 @@ export default function SleepCalculator({ showAttribution = false }) {
             :
           </span>
           <label htmlFor="minute" style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', overflow: 'hidden' }}>
-            Minutes
+            Minuty
           </label>
           <select
             id="minute"
@@ -310,7 +310,7 @@ export default function SleepCalculator({ showAttribution = false }) {
             {minutes.map(m => <option key={m} value={m}>{m}</option>)}
           </select>
           <label htmlFor="period" style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', overflow: 'hidden' }}>
-            AM or PM
+            AM lub PM
           </label>
           <select
             id="period"
@@ -359,13 +359,13 @@ export default function SleepCalculator({ showAttribution = false }) {
             }}
             onClick={handleCalculate}
           >
-            Calculate Time
+            Oblicz czas
           </button>
         </div>
       </div>
 
       {/* ---- Results Card ---- */}
-      <div style={resultTransition} role="region" aria-live="polite" aria-label="Sleep Calculator Results">
+      <div style={resultTransition} role="region" aria-live="polite" aria-label="Wyniki kalkulatora snu">
         {/* Results heading */}
         <div style={{
           textAlign: "center",
@@ -434,8 +434,8 @@ export default function SleepCalculator({ showAttribution = false }) {
         }}>
           <div style={{ marginBottom: "0.375em" }}>
             {mode === "wake"
-              ? "If you go to bed at these times, you'll be able to complete 90-minute sleep cycles."
-              : "If you wake up at these times, you'll have slept several complete 90-minute cycles."}
+              ? "Kładąc się spać o tych godzinach, zrealizujesz 90-minutowe cykle snu."
+              : "Wstając o tych godzinach, będziesz mieć za sobą kilka pełnych 90-minutowych cykli."}
           </div>
           <div>
             {bottomLine}
@@ -466,7 +466,7 @@ export default function SleepCalculator({ showAttribution = false }) {
               transition: "filter 0.16s"
             }}
           >
-            ← Back
+            ← Wróć
           </button>
         </div>
       </div>

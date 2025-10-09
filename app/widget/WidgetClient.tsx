@@ -8,8 +8,9 @@ import SleepCalculator from '../components/SleepCalculator';
  * WidgetClient component
  * - Renders the SleepCalculator in "widget" mode with attribution enabled.
  * - Used in the embeddable widget page.
+ * - Polish version for kalkulatorsnu.com.
  */
-export default function WidgetPage() {
+export default function WidgetClient() {
   return (
     <div
       style={{
@@ -19,17 +20,17 @@ export default function WidgetPage() {
         alignItems: 'center',
         justifyContent: 'center',
         backgroundColor: 'transparent',
-        padding: '2rem 1rem', // ⬅️ Horizontal padding on mobile
+        padding: '2rem 1rem', // Horizontal padding on mobile
         boxSizing: 'border-box',
       }}
     >
       <div
         style={{
           width: '100%',
-          maxWidth: '410px', // ⬅️ Match the width in the embed code
+          maxWidth: '410px', // Match the width in the embed code
         }}
       >
-        <SleepCalculator/>
+        <SleepCalculator />
       </div>
     </div>
   );

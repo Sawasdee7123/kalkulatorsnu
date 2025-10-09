@@ -15,31 +15,33 @@ export default function Footer() {
         fontSize: '1rem',
       }}
     >
-      <nav aria-label="Footer">
+      <nav aria-label="Stopka">
         <div className="footer-columns">
           <div className="footer-col">
-            <div className="footer-title">Site</div>
-            <Link href="/" style={footerLink}>Calculator</Link>
-            <Link href="/learn-to-sleep-better" style={footerLink}>Learn to Sleep Better</Link>
-            <Link href="/embed-sleep-calculator" style={footerLink}>Add the Calculator to Your Site</Link>
-            <Link href="/about" style={footerLink}>About Us</Link>
+            <div className="footer-title">Strona</div>
+            <Link href="/" style={footerLink}>Kalkulator</Link>
+            <Link href="/jak-lepiej-spac" style={footerLink}>Jak lepiej spać</Link>
+            <Link href="/dodaj-kalkulator-na-swoja-strone" style={footerLink}>Dodaj kalkulator na swoją stronę</Link>
+            <Link href="/about" style={footerLink}>O nas</Link>
           </div>
           <div className="footer-col">
-            <div className="footer-title">Legal</div>
-            <Link href="/privacy-policy" style={footerLink}>Privacy Policy</Link>
-            <Link href="/terms-and-conditions" style={footerLink}>Terms & Conditions</Link>
-            <Link href="/contact" style={footerLink}>Contact</Link>
+            <div className="footer-title">Prawne</div>
+            <Link href="/polityka-prywatnosci" style={footerLink}>Polityka prywatności</Link>
+            <Link href="/regulamin" style={footerLink}>Regulamin</Link>
+            <Link href="/kontakt" style={footerLink}>Kontakt</Link>
           </div>
         </div>
       </nav>
-      <small style={{
-        opacity: 0.7,
-        fontSize: '0.93rem',
-        display: 'block',
-        textAlign: 'center',
-        marginTop: '0.7rem'
-      }}>
-        © 2025 Sleep Calculator
+      <small
+        style={{
+          opacity: 0.7,
+          fontSize: '0.93rem',
+          display: 'block',
+          textAlign: 'center',
+          marginTop: '0.7rem'
+        }}
+      >
+        © 2025 Kalkulator Snu
       </small>
       <style jsx>{`
         .footer-columns {

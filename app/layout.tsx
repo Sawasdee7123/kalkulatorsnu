@@ -12,25 +12,26 @@ import LayoutShell from './components/LayoutShell';
 
 import LanguagePrompt from './components/LanguagePrompt';
 
-
-// Configure Inter font for all Latin characters and assign CSS variable
+// Configure Inter font and include latin-ext for Polish diacritics
 const inter = Inter({
-  subsets: ['latin'],
+  subsets: ['latin', 'latin-ext'],
   variable: '--font-inter',
 });
 
-// Configure Playfair Display font for site title/headings and assign CSS variable
+// Configure Playfair Display (headings) with latin-ext
 const playfair = Playfair_Display({
-  subsets: ['latin'],
+  subsets: ['latin', 'latin-ext'],
   variable: '--font-playfair',
   weight: ['700'],
 });
 
-// Static metadata for SEO and browser tab
+// Static metadata for SEO and browser tab (Polish site)
 export const metadata: Metadata = {
-  metadataBase: new URL('https://mysleepcalculator.net'),       // important
-  title: 'Sleep Calculator | Find Your Ideal Time to Sleep and Wake Up',
-  description: 'Use our Sleep Calculator to discover the best times to go to bed and wake up. Improve your sleep and well-being with personalized sleep timing.',
+  metadataBase: new URL('https://kalkulatorsnu.com'), // <-- Polish domain
+  title: 'Kalkulator Snu | Wyznacz idealną porę snu i pobudki',
+  description:
+    'Użyj Kalkulatora Snu, aby odkryć najlepsze godziny zasypiania i pobudki. Popraw jakość snu i samopoczucie dzięki właściwemu planowaniu cykli.',
+
   icons: {
     icon: '/favicon.ico',
     shortcut: '/favicon.ico',
@@ -38,40 +39,41 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    // Open Graph data for social link previews
-    title: 'Sleep Calculator | Find Your Ideal Time to Sleep and Wake Up',
-    description: 'Use our Sleep Calculator to discover the best times to go to bed and wake up. Improve your sleep and well-being with personalized sleep timing.',
-    url: 'https://mysleepcalculator.net',
-    locale: 'en_US',
+    // Open Graph data for social link previews (Polish)
+    title: 'Kalkulator Snu | Wyznacz idealną porę snu i pobudki',
+    description:
+      'Użyj Kalkulatora Snu, aby odkryć najlepsze godziny zasypiania i pobudki. Popraw jakość snu i samopoczucie dzięki właściwemu planowaniu cykli.',
+    url: 'https://kalkulatorsnu.com',
+    locale: 'pl_PL',
     images: [
       {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Sleep Calculator',
+        alt: 'Kalkulator Snu',
       },
     ],
-    siteName: 'Sleep Calculator',
+    siteName: 'Kalkulator Snu',
     type: 'website',
   },
 
   twitter: {
-    // Twitter Card meta for Twitter link previews
+    // Twitter Card meta (Polish)
     card: 'summary_large_image',
-    title: 'Sleep Calculator | Find Your Ideal Time to Sleep and Wake Up',
-    description: 'Use our Sleep Calculator to discover the best times to go to bed and wake up. Improve your sleep and well-being with personalized sleep timing.',
+    title: 'Kalkulator Snu | Wyznacz idealną porę snu i pobudki',
+    description:
+      'Użyj Kalkulatora Snu, aby odkryć najlepsze godziny zasypiania i pobudki. Popraw jakość snu i samopoczucie dzięki właściwemu planowaniu cykli.',
     images: ['/og-image.png'],
   },
 
   // NOTE: no "alternates" here; pages will set their own hreflang
-
 };
 
 /**
  * RootLayout component
- * - The main global layout for all pages.
- * - Sets up global HTML/head, fonts, schema.org data, background, and main layout structure.
- * - Wraps all content in AppBody and LayoutShell for consistent layout and UI.
+ * - Global layout for the Polish site
+ * - Sets up global HTML/head, fonts, schema.org data, background, and main layout structure
+ * - Wraps all content in AppBody and LayoutShell for consistent layout and UI
  */
 export default function RootLayout({
   children,
@@ -79,40 +81,41 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="pl">
       <head>
         {/* Favicon link */}
         <link rel="icon" href="/favicon.ico" />
 
-        {/* Schema.org structured data for SEO */}
+        {/* Schema.org structured data for SEO (Polish) */}
         <Script id="jsonld-webpage" type="application/ld+json">
           {JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "WebPage",
-            "name": "Sleep Calculator",
-            "alternateName": "Calculadora de Sueño",
-            "url": "https://mysleepcalculator.net",
-            "description": "Use our Sleep Calculator to discover the best times to go to bed and wake up.",
-            "image": "https://mysleepcalculator.net/og-image.png",
-            "inLanguage": "en"
+            '@context': 'https://schema.org',
+            '@type': 'WebPage',
+            name: 'Kalkulator Snu',
+            alternateName: 'Sleep Calculator',
+            url: 'https://kalkulatorsnu.com',
+            description:
+              'Użyj Kalkulatora Snu, aby odkryć najlepsze godziny zasypiania i pobudki.',
+            image: 'https://kalkulatorsnu.com/og-image.png',
+            inLanguage: 'pl',
           })}
         </Script>
 
         <Script id="jsonld-organization" type="application/ld+json">
           {JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "Organization",
-            "name": "Sleep Calculator",
-            "url": "https://mysleepcalculator.net",
-            "logo": "https://mysleepcalculator.net/logo.png",
-            "alternateName": "Calculadora de Sueño",
-            "sameAs": [
-              "https://mysleepcalculator.net",
-              "https://calculadoraciclosdesueno.com"
-            ]
+            '@context': 'https://schema.org',
+            '@type': 'Organization',
+            name: 'Kalkulator Snu',
+            url: 'https://kalkulatorsnu.com',
+            logo: 'https://kalkulatorsnu.com/logo.png',
+            alternateName: 'Sleep Calculator',
+            sameAs: [
+              'https://kalkulatorsnu.com',
+              'https://mysleepcalculator.net',
+              'https://calculadoraciclosdesueno.com',
+            ],
           })}
         </Script>
-
       </head>
 
       <body
@@ -125,12 +128,11 @@ export default function RootLayout({
           zIndex: 0,
         }}
       >
-
         <LanguagePrompt />
 
-        {/* AppBody adds analytics, background, and footer (see AppBody.tsx) */}
+        {/* AppBody adds analytics, background, and footer */}
         <AppBody>
-          {/* LayoutShell adds header and main navigation (see LayoutShell.tsx) */}
+          {/* LayoutShell adds header and main navigation */}
           <LayoutShell>{children}</LayoutShell>
         </AppBody>
       </body>

@@ -8,37 +8,37 @@ import { useRef, useState, Fragment } from 'react';
 const howToSchema = {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "How to Add the Sleep Calculator to Your Website",
-  "description": "Step-by-step guide to embed the free Sleep Calculator on any website or blog.",
-  "inLanguage": "en",
-  "image": "https://mysleepcalculator.net/og-image.png",
+  "name": "Jak dodać Kalkulator Snu na swoją stronę",
+  "description": "Instrukcja krok po kroku, jak osadzić darmowy Kalkulator Snu na dowolnej stronie lub blogu.",
+  "inLanguage": "pl",
+  "image": "https://kalkulatorsnu.com/og-image.png",
   "totalTime": "PT2M",
   "supply": [
-    { "@type": "HowToSupply", "name": "HTML widget code" }
+    { "@type": "HowToSupply", "name": "Kod HTML widżetu" }
   ],
   "tool": [
-    { "@type": "HowToTool", "name": "Website editor" }
+    { "@type": "HowToTool", "name": "Edytor strony internetowej" }
   ],
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Copy the widget code",
-      "text": "Copy the HTML code provided on this page."
+      "name": "Skopiuj kod widżetu",
+      "text": "Skopiuj kod HTML zamieszczony na tej stronie."
     },
     {
       "@type": "HowToStep",
-      "name": "Paste the code on your site",
-      "text": "Paste the copied code into the desired section of your website or blog."
+      "name": "Wklej kod na swojej stronie",
+      "text": "Wklej skopiowany kod w wybrane miejsce na stronie lub blogu."
     },
     {
       "@type": "HowToStep",
-      "name": "Save and check",
-      "text": "Save your changes and verify the calculator displays correctly on both mobile and desktop."
+      "name": "Zapisz i sprawdź",
+      "text": "Zapisz zmiany i upewnij się, że kalkulator poprawnie wyświetla się na komputerze i telefonie."
     },
     {
       "@type": "HowToStep",
-      "name": "Contact if needed",
-      "text": "If you have questions, contact info@mysleepcalculator.net"
+      "name": "Skontaktuj się w razie potrzeby",
+      "text": "Jeśli masz pytania, napisz na adres info@kalkulatorsnu.com"
     }
   ]
 };
@@ -47,38 +47,38 @@ const howToSchema = {
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "inLanguage": "en",
+  "inLanguage": "pl",
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Is the calculator free?",
+      "name": "Czy kalkulator jest darmowy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, you can freely embed it on your site and offer it to your visitors."
+        "text": "Tak, możesz bezpłatnie osadzić go na swojej stronie i udostępnić odwiedzającym."
       }
     },
     {
       "@type": "Question",
-      "name": "Does it work on mobile?",
+      "name": "Czy działa na telefonach?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, the widget is fully responsive and works on all screen sizes."
+        "text": "Tak, widżet jest w pełni responsywny i działa na wszystkich rozmiarach ekranów."
       }
     },
     {
       "@type": "Question",
-      "name": "Is it safe for my users?",
+      "name": "Czy to bezpieczne dla użytkowników?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The calculator collects no personal data and requires no login. It's a simple, safe tool for users."
+        "text": "Kalkulator nie zbiera danych osobowych i nie wymaga logowania. To proste i bezpieczne narzędzie."
       }
     },
     {
       "@type": "Question",
-      "name": "What kind of websites can include the calculator?",
+      "name": "Na jakich stronach mogę umieścić kalkulator?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Any site, blog, educational portal, or health & wellness website can embed it."
+        "text": "Na każdej stronie, blogu, portalu edukacyjnym lub serwisie o zdrowiu i dobrostanie."
       }
     }
   ]
@@ -95,9 +95,9 @@ export default function CalculatorInstructions() {
   const codeString = `<div style="max-width:410px; width:100%; background:#0c0c0c; border-radius:28px; margin:0 auto;">
   <div style="position:relative; width:100%; padding-top:136.5%;">
     <iframe
-      src="https://mysleepcalculator.net/widget"
-      title="Sleep Calculator"
-      aria-label="Sleep Calculator"
+      src="https://kalkulatorsnu.com/widget"
+      title="Kalkulator Snu"
+      aria-label="Kalkulator Snu"
       loading="lazy"
       style="position:absolute; top:0; left:0; width:100%; height:100%; border-radius:28px; background:#0c0c0c;"
       allowfullscreen
@@ -105,10 +105,10 @@ export default function CalculatorInstructions() {
   </div>
 </div>
 <p style="text-align:center; font-size:0.98rem; margin-top:0.6em;">
-  <span style="color:#454553;">Calculator by</span>
-  <a href="https://mysleepcalculator.net/" target="_blank" rel="noopener noreferrer"
+  <span style="color:#454553;">Kalkulator od</span>
+  <a href="https://kalkulatorsnu.com/" target="_blank" rel="noopener noreferrer"
      style="color:#3578e5; text-decoration:underline; font-weight:500;">
-    mysleepcalculator.net
+    kalkulatorsnu.com
   </a>
 </p>`;
 
@@ -123,10 +123,10 @@ export default function CalculatorInstructions() {
         setCopied(true);
         setTimeout(() => setCopied(false), 1800);
       } catch (error) {
-        window.prompt('Copy the code manually:', codeString);
+        window.prompt('Skopiuj kod ręcznie:', codeString);
       }
     } else {
-      window.prompt('Copy the code manually:', codeString);
+      window.prompt('Skopiuj kod ręcznie:', codeString);
     }
   };
 
@@ -145,26 +145,27 @@ export default function CalculatorInstructions() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
-      <main className="main-style" aria-label="Instructions for embedding the Sleep Calculator on any website">
+      <main className="main-style" aria-label="Instrukcja osadzenia Kalkulatora Snu na dowolnej stronie">
 
         {/* Title and Intro */}
         <h1>
-          How to Add the Sleep Calculator to Your Website
+          Jak dodać Kalkulator Snu na swoją stronę
         </h1>
 
         <p>
-          Want to embed our Sleep Calculator on your site, blog, or health page? It’s super easy, just follow these steps to add the interactive tool for free, no signup required.
+          Chcesz osadzić nasz Kalkulator Snu na swojej stronie, blogu albo w serwisie o zdrowiu?
+          To bardzo proste — postępuj według kroków poniżej. Narzędzie jest darmowe i nie wymaga rejestracji.
         </p>
 
         {/* Quick Instructions Heading */}
         <h2>
-          Quick Instructions
+          Szybka instrukcja
         </h2>
 
         {/* Step 1: Copy the code */}
         <ol>
           <li>
-            Copy the following code and paste it where you want the calculator to appear.
+            Skopiuj poniższy kod i wklej go w miejscu, w którym chcesz wyświetlić kalkulator.
           </li>
         </ol>
 
@@ -172,7 +173,7 @@ export default function CalculatorInstructions() {
         <div style={{ display: 'flex', justifyContent: 'flex-end', marginBottom: '-2.7rem', marginRight: '0.6rem', zIndex: 1, position: 'relative' }}>
           <button
             onClick={handleCopy}
-            aria-label="Copy the HTML code to embed the widget"
+            aria-label="Skopiuj kod HTML do osadzenia widżetu"
             style={{
               background: '#f4d35e',
               color: '#181a30',
@@ -186,7 +187,7 @@ export default function CalculatorInstructions() {
               transition: 'background 0.18s'
             }}
           >
-            {copied ? 'Copied!' : 'Copy Code'}
+            {copied ? 'Skopiowano!' : 'Kopiuj kod'}
           </button>
         </div>
 
@@ -221,28 +222,28 @@ export default function CalculatorInstructions() {
         {/* Steps 2-4: Paste, check, contact */}
         <ol start={2}>
           <li>
-            Paste the code into your page, post, sidebar, or wherever you want it to show up.
-            On WordPress, Blogger, etc., use a “Custom HTML” block.
+            Wklej kod na stronie, w poście, pasku bocznym lub w dowolnym miejscu.
+            W WordPressie, Bloggerze itp. użyj bloku „Własny HTML”.
           </li>
           <li>
-            Save your changes and make sure the calculator displays correctly on both desktop and mobile.
+            Zapisz zmiany i sprawdź, czy kalkulator poprawnie wyświetla się na komputerze i telefonie.
           </li>
           <li>
-            If you need help, feel free to email us at:{' '}
+            W razie problemów napisz do nas na adres:{' '}
             <a
-              href="mailto:info@mysleepcalculator.net"
+              href="mailto:info@kalkulatorsnu.com"
               className="email-link"
-              aria-label="Send email to info@mysleepcalculator.net"
+              aria-label="Wyślij e-mail na info@kalkulatorsnu.com"
             >
-              info@mysleepcalculator.net
+              info@kalkulatorsnu.com
             </a>
           </li>
         </ol>
 
         {/* Preview Section */}
-        <h2 style={{ marginTop: '2.4rem' }}>Preview</h2>
+        <h2 style={{ marginTop: '2.4rem' }}>Podgląd</h2>
         <p>
-          This is what the calculator will look like on your site:
+          Tak będzie wyglądał kalkulator na Twojej stronie:
         </p>
         <div style={{
           maxWidth: '410px',
@@ -257,9 +258,9 @@ export default function CalculatorInstructions() {
             paddingTop: '136.5%'
           }}>
             <iframe
-              src="https://mysleepcalculator.net/widget"
-              title="Sleep Calculator"
-              aria-label="Sleep Calculator"
+              src="https://kalkulatorsnu.com/widget"
+              title="Kalkulator Snu"
+              aria-label="Kalkulator Snu"
               loading="lazy"
               style={{
                 position: 'absolute',
@@ -279,10 +280,9 @@ export default function CalculatorInstructions() {
           fontSize: '0.98rem',
           marginTop: '0.6em'
         }}>
-          <span style={{ color: '#454553' }}>Calculator by</span>{' '}
-          {' '}
+          <span style={{ color: '#454553' }}>Kalkulator od</span>{' '}
           <a
-            href="https://mysleepcalculator.net/"
+            href="https://kalkulatorsnu.com/"
             target="_blank"
             rel="noopener noreferrer"
             style={{
@@ -291,44 +291,45 @@ export default function CalculatorInstructions() {
               fontWeight: 500
             }}
           >
-            mysleepcalculator.net
+            kalkulatorsnu.com
           </a>
         </p>
 
         {/* FAQ Section */}
         <h2>
-          Frequently Asked Questions (FAQ)
+          Najczęściej zadawane pytania (FAQ)
         </h2>
 
         {/* Each FAQ as a details/summary for easy mobile reading */}
         <details className="faq-details">
-          <summary className="faq-summary">Is the calculator free?</summary>
+          <summary className="faq-summary">Czy kalkulator jest darmowy?</summary>
           <p>
-            Yes, you can freely embed it on your site and offer it to your visitors.
+            Tak, możesz bezpłatnie osadzić go na swojej stronie i udostępnić odwiedzającym.
           </p>
         </details>
         <details className="faq-details">
-          <summary className="faq-summary">Does it work on mobile?</summary>
+          <summary className="faq-summary">Czy działa na telefonach?</summary>
           <p>
-            Yes, the widget is fully responsive and works on all screen sizes.
+            Tak, widżet jest w pełni responsywny i działa na wszystkich rozmiarach ekranów.
           </p>
         </details>
         <details className="faq-details">
-          <summary className="faq-summary">Is it safe for my users?</summary>
+          <summary className="faq-summary">Czy to bezpieczne dla użytkowników?</summary>
           <p>
-            The calculator collects no personal data and requires no login. It's a simple, safe tool for users.
+            Kalkulator nie zbiera danych osobowych i nie wymaga logowania. To proste i bezpieczne narzędzie.
           </p>
         </details>
         <details className="faq-details">
-          <summary className="faq-summary">What kind of websites can include the calculator?</summary>
+          <summary className="faq-summary">Na jakich stronach mogę umieścić kalkulator?</summary>
           <p>
-            Any site, blog, educational portal, or health & wellness website can embed it.
+            Na każdej stronie, blogu, portalu edukacyjnym lub serwisie o zdrowiu i dobrostanie.
           </p>
         </details>
 
         {/* Final note */}
         <div className="page-note">
-          Do you run a blog or wellness website? Adding the Sleep Calculator is a simple way to give your users more value, no signups or payments required.
+          Prowadzisz blog lub serwis o zdrowiu? Dodanie Kalkulatora Snu to prosty sposób,
+          by dać użytkownikom realną wartość — bez rejestracji i opłat.
         </div>
       </main>
     </Fragment>

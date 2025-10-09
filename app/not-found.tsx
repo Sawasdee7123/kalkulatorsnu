@@ -3,10 +3,11 @@ import Link from 'next/link';
 // Type definition for static page metadata
 import { Metadata } from 'next';
 
-// Static metadata for SEO and browser tab
+// Static metadata for SEO and browser tab (Polish)
 export const metadata: Metadata = {
-  title: 'Page Not Found - Sleep Calculator',
-  description: 'The page you are looking for does not exist. Go back to the Sleep Calculator homepage.',
+  title: 'Strona nie znaleziona - Kalkulator Snu',
+  description:
+    'Strona, której szukasz, nie istnieje. Wróć do strony głównej Kalkulatora Snu.',
 };
 
 /**
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
 export default function NotFoundPage() {
   return (
     <main
-      aria-label="Page not found"
+      aria-label="Strona nie znaleziona"
       style={{
         display: 'flex',
         flexDirection: 'column',
@@ -36,26 +37,26 @@ export default function NotFoundPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "WebPage",
-            "name": "Page Not Found",
-            "description": "Custom 404 page of Sleep Calculator",
-            "url": "https://mysleepcalculator.net/404",
-            "inLanguage": "en",
+            '@context': 'https://schema.org',
+            '@type': 'WebPage',
+            name: 'Strona nie znaleziona',
+            description: 'Strona 404 serwisu Kalkulator Snu',
+            url: 'https://kalkulatorsnu.com/404',
+            inLanguage: 'pl',
           }),
         }}
       />
 
       {/* Big 404 headline */}
       <h1>404</h1>
+
       {/* User-friendly message */}
-      <p>
-        Oops... We couldn’t find the page you were looking for.
-      </p>
+      <p>Ups... Nie mogliśmy znaleźć strony, której szukasz.</p>
+
       {/* Button to go back to homepage */}
       <Link
         href="/"
-        aria-label="Back to homepage"
+        aria-label="Powrót na stronę główną"
         style={{
           padding: '1rem 2rem',
           borderRadius: '12px',
@@ -67,7 +68,7 @@ export default function NotFoundPage() {
           boxShadow: '0 4px 18px 0 #f4d35e33',
         }}
       >
-        ← Back to Homepage
+        ← Powrót na stronę główną
       </Link>
     </main>
   );

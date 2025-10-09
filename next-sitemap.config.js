@@ -1,5 +1,5 @@
 module.exports = {
-  siteUrl: 'https://mysleepcalculator.net',
+  siteUrl: 'https://kalkulatorsnu.com',
   generateRobotsTxt: true, // Generate robots.txt
   sitemapSize: 5000,
   exclude: [

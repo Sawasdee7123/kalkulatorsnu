@@ -1,41 +1,41 @@
-# Sleep Calculator
+# Kalkulator Snu
 
-**Sleep Calculator** is a free, easy-to-use tool that helps you find the best time to go to sleep or wake up, based on natural 90-minute sleep cycles. Optimize your rest, wake up refreshed, and improve your sleep health with just one click.
+**Kalkulator Snu** to darmowe, proste w użyciu narzędzie, które pomaga znaleźć najlepszą porę zasypiania lub pobudki na podstawie naturalnych 90-minutowych cykli snu. Zoptymalizuj odpoczynek, budź się rześko i popraw higienę snu jednym kliknięciem.
 
-Try the calculator here: [https://mysleepcalculator.net](https://mysleepcalculator.net)
-
----
-
-## Key Features
-
-- 100% free and in English
-- Calculates the best time to sleep or wake up
-- Based on natural sleep cycles
-- Fully responsive (works on mobile, tablet, and desktop)
-- Easy-to-integrate widget for any website or blog
-- No registration required
+Wypróbuj kalkulator tutaj: [https://kalkulatorsnu.com](https://kalkulatorsnu.com)
 
 ---
 
-## Preview
+## Kluczowe funkcje
 
-![Preview of the Sleep Calculator](public/screenshot.png)
+- 100% darmowy i po polsku
+- Oblicza najlepszą porę snu lub pobudki
+- Oparty na naturalnych cyklach snu
+- W pełni responsywny (działa na telefonie, tablecie i komputerze)
+- Łatwy w osadzeniu widget na dowolnej stronie lub blogu
+- Brak konieczności rejestracji
 
 ---
 
-## How to Embed the Calculator on Your Website
+## Podgląd
 
-Easily add our calculator to your blog or website by copying the embed code below. This allows your visitors to calculate their sleep cycles directly from your page.
+![Podgląd Kalkulatora Snu](public/screenshot.png)
 
-### Embed Code:
+---
+
+## Jak osadzić kalkulator na swojej stronie
+
+Łatwo dodaj nasz kalkulator do bloga lub strony, kopiując poniższy kod osadzenia. Dzięki temu Twoi odwiedzający będą mogli obliczać cykle snu bezpośrednio na Twojej stronie.
+
+### Kod do osadzenia:
 
 ```html
 <div style="max-width:410px; width:100%; background:#0c0c0c; border-radius:28px; margin:0 auto;">
   <div style="position:relative; width:100%; padding-top:136.5%;">
     <iframe
-      src="https://mysleepcalculator.net/widget"
-      title="Sleep Calculator"
-      aria-label="Sleep Calculator"
+      src="https://kalkulatorsnu.com/widget"
+      title="Kalkulator Snu"
+      aria-label="Kalkulator Snu"
       loading="lazy"
       style="position:absolute; top:0; left:0; width:100%; height:100%; border-radius:28px; background:#0c0c0c;"
       allowfullscreen
@@ -43,9 +43,9 @@ Easily add our calculator to your blog or website by copying the embed code belo
   </div>
 </div>
 <p style="text-align:center; font-size:0.98rem; margin-top:0.6em;">
-  <span style="color:#454553;">Calculator by</span>
-  <a href="https://mysleepcalculator.net/" target="_blank" rel="noopener noreferrer"
+  <span style="color:#454553;">Kalkulator od</span>
+  <a href="https://kalkulatorsnu.com/" target="_blank" rel="noopener noreferrer"
      style="color:#3578e5; text-decoration:underline; font-weight:500;">
-    mysleepcalculator.net
+    kalkulatorsnu.com
   </a>
 </p>

@@ -1,21 +1,23 @@
-# Contribution Guide
+# Przewodnik Współtworzenia
 
-Thank you for your interest in improving this project!
+Dziękujemy za zainteresowanie ulepszaniem tego projektu!
 
-Currently, **direct contributions (pull requests) are not accepted** in this repository. If you have a suggestion, find a bug, or want to propose an improvement, please open an *Issue* with a clear description of your idea.
+Obecnie **bezpośrednie wkłady (pull requests) nie są akceptowane** w tym repozytorium.  
+Jeśli masz sugestię, znalazłeś błąd lub chcesz zaproponować ulepszenie, otwórz *Issue* z jasnym opisem swojego pomysłu.
 
-Any bug report, question, or comment is welcome to help improve the quality of the calculator for the entire community.
+Każde zgłoszenie błędu, pytanie lub komentarz jest mile widziane i pomaga poprawić jakość kalkulatora dla całej społeczności.
 
-## How to Report a Problem
+## Jak zgłosić problem
 
-1. Go to the “Issues” tab in this repository.
-2. Click on “New Issue”.
-3. Clearly describe the problem, including steps to reproduce it if applicable.
+1. Przejdź do zakładki „Issues” w tym repozytorium.  
+2. Kliknij „New Issue”.  
+3. Dokładnie opisz problem, w tym kroki pozwalające go odtworzyć (jeśli to możliwe).
 
-## Code of Conduct
+## Kodeks Postępowania
 
-Please maintain respect and courtesy in all interactions. See the [Code of Conduct](./CODE_OF_CONDUCT.md) for more details.
+Zachowuj szacunek i uprzejmość we wszystkich interakcjach.  
+Zobacz [Kodeks Postępowania](./CODE_OF_CONDUCT.md), aby uzyskać więcej informacji.
 
 ---
 
-**Thank you for contributing to digital well-being!**
+**Dziękujemy za Twój wkład w cyfrowe dobrostan!**

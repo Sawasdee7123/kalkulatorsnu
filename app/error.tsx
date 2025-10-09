@@ -10,6 +10,7 @@ import { useEffect } from 'react';  // React hook for side effects (used here to
  * - Provides buttons to retry the action or return to homepage.
  * - Logs the error to the console for debugging.
  * - Customizes styles to match brand/UI.
+ * - Polish version for kalkulatorsnu.com (public text localized; comments remain in English)
  */
 export default function GlobalError({ error, reset }: { error: Error; reset: () => void }) {
   // Log error to console for debugging (runs whenever the error changes)
@@ -20,22 +21,24 @@ export default function GlobalError({ error, reset }: { error: Error; reset: () 
   return (
     <main
       className="main-style"
-      aria-label="Global error page"
+      aria-label="Strona błędu globalnego"
       role="alert"
     >
 
       {/* Main error headline */}
-      <h1>Something went wrong!</h1>
+      <h1>Coś poszło nie tak!</h1>
+
       {/* Friendly explanation */}
       <p>
-        An unexpected error occurred. Please try again or return to the homepage.
+        Wystąpił nieoczekiwany błąd. Spróbuj ponownie lub wróć na stronę główną.
       </p>
+
       {/* Action buttons: retry or return home */}
       <div style={{ display: 'flex', gap: '1rem' }}>
         {/* Retry button calls the reset handler provided by Next.js */}
         <button
           onClick={() => reset()}
-          aria-label="Retry the action"
+          aria-label="Spróbuj ponownie"
           style={{
             padding: '1rem 2rem',
             borderRadius: '12px',
@@ -49,13 +52,13 @@ export default function GlobalError({ error, reset }: { error: Error; reset: () 
             cursor: 'pointer',
           }}
         >
-          Retry
+          Spróbuj ponownie
         </button>
 
         {/* Link back to homepage */}
         <Link
           href="/"
-          aria-label="Return to the homepage"
+          aria-label="Powrót na stronę główną"
           style={{
             padding: '1rem 2rem',
             borderRadius: '12px',
@@ -67,7 +70,7 @@ export default function GlobalError({ error, reset }: { error: Error; reset: () 
             boxShadow: '0 4px 18px 0 #f4d35e33',
           }}
         >
-          ← Return to homepage
+          ← Powrót na stronę główną
         </Link>
       </div>
     </main>

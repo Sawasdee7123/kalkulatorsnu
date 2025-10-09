@@ -4,13 +4,14 @@ import Link from 'next/link';
 
 /**
  * A reusable button that links back to the main Sleep Calculator page.
+ * (All internal explanations remain in English.)
  */
 export default function ReturnButton() {
   return (
     <div style={{ marginTop: '2rem' }}>
       <Link
         href="/"
-        aria-label="Back to the Sleep Calculator"
+        aria-label="Powrót do Kalkulatora Snu"
         style={{
           padding: '0.8rem 2rem',
           borderRadius: '12px',
@@ -22,7 +23,7 @@ export default function ReturnButton() {
           boxShadow: '0 4px 18px 0 #f4d35e33',
         }}
       >
-        ← Back to Calculator
+        ← Powrót do kalkulatora
       </Link>
     </div>
   );

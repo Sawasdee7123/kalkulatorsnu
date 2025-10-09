@@ -29,8 +29,13 @@ export default function LayoutShell({ children }: { children: React.ReactNode })
       {/* Only show Header & CookieConsentBanner if not on the widget route */}
       {!hideHeader && <Header />}
       {!hideCookieBanner && <CookieConsentBanner />}
+
       {/* Render the main page content */}
       {children}
+
+      {/* Always display the Footer except on /widget if desired
+          (currently Footer is always visible; change if needed) */}
+      <Footer />
     </>
   );
 }

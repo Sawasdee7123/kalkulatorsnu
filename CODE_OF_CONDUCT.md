@@ -1,37 +1,37 @@
-# Code of Conduct
+# Kodeks Postępowania
 
-As members, contributors, and leaders of this project, and in the interest of fostering an open and welcoming community, we pledge to make participation in our project and our community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socioeconomic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
+Jako członkowie, współtwórcy i liderzy tego projektu, w trosce o stworzenie otwartej i przyjaznej społeczności, zobowiązujemy się do zapewnienia udziału w naszym projekcie i naszej społeczności w atmosferze wolnej od nękania — niezależnie od wieku, budowy ciała, widocznej lub niewidocznej niepełnosprawności, pochodzenia etnicznego, cech płciowych, tożsamości i ekspresji płciowej, poziomu doświadczenia, wykształcenia, statusu społeczno-ekonomicznego, narodowości, wyglądu zewnętrznego, rasy, religii czy orientacji seksualnej.
 
-## Our Standards
+## Nasze Standardy
 
-Examples of behavior that contributes to creating a positive environment include:
+Przykłady zachowań, które przyczyniają się do tworzenia pozytywnego środowiska obejmują:
 
-- Using welcoming and inclusive language
-- Respecting different viewpoints and experiences
-- Accepting constructive criticism gracefully
-- Focusing on what is best for the community
-- Showing empathy toward other community members
+- Używanie przyjaznego i włączającego języka
+- Szacunek dla różnych punktów widzenia i doświadczeń
+- Przyjmowanie konstruktywnej krytyki z wdzięcznością
+- Skupienie się na tym, co najlepsze dla społeczności
+- Okazywanie empatii wobec innych członków społeczności
 
-Examples of unacceptable behavior by participants include:
+Przykłady zachowań nieakceptowalnych przez uczestników obejmują:
 
-- The use of sexualized language or imagery and unwelcome sexual attention or advances
-- Trolling, insulting or derogatory comments, and personal or political attacks
-- Public or private harassment
-- Publishing others’ private information, such as physical or email addresses, without explicit permission
-- Other conduct which could reasonably be considered inappropriate in a professional setting
+- Używanie seksualizowanego języka lub obrazów oraz niepożądane uwagi lub zaloty o charakterze seksualnym
+- Trollowanie, obraźliwe lub poniżające komentarze, a także ataki osobiste lub polityczne
+- Publiczne lub prywatne nękanie
+- Publikowanie prywatnych informacji innych osób, takich jak adres fizyczny lub adres e-mail, bez wyraźnej zgody
+- Inne zachowania, które w rozsądny sposób można uznać za nieodpowiednie w profesjonalnym środowisku
 
-## Community Responsibilities
+## Odpowiedzialność Społeczności
 
-Project maintainers are responsible for clarifying standards of acceptable behavior and are expected to take appropriate and fair corrective action in response to any behavior that they deem inappropriate, threatening, offensive, or harmful.
+Opiekunowie projektu są odpowiedzialni za wyjaśnianie standardów akceptowalnego zachowania i powinni podejmować odpowiednie oraz sprawiedliwe działania naprawcze w odpowiedzi na wszelkie zachowania uznane za nieodpowiednie, zagrażające, obraźliwe lub szkodliwe.
 
-## Scope
+## Zakres
 
-This Code of Conduct applies within all project spaces and also applies when an individual is officially representing the project in public spaces.
+Ten Kodeks Postępowania obowiązuje we wszystkich przestrzeniach projektu, a także wtedy, gdy dana osoba oficjalnie reprezentuje projekt w przestrzeni publicznej.
 
-## Enforcement
+## Egzekwowanie
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by opening an *Issue* in the repository or contacting the maintainer through GitHub.
+Przypadki nadużyć, nękania lub innego niedopuszczalnego zachowania można zgłaszać poprzez otwarcie *Issue* w repozytorium lub kontakt z opiekunem projektu za pośrednictwem GitHub.
 
 ---
 
-Based on the [Contributor Covenant](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md), version 2.1.
+Na podstawie [Contributor Covenant](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md), wersja 2.1.

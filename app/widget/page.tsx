@@ -5,9 +5,11 @@ import WidgetClient from './WidgetClient';
 import type { Metadata } from 'next';
 
 // Static metadata for SEO and search engine control (prevents indexing, sets canonical, etc.)
-export const metadata = {
-  title: 'Sleep Calculator - Widget',
-  description: 'Embeddable sleep calculator to help you plan your sleep cycles.',
+// NOTE: This is the **Polish** version for kalkulatorsnu.com.
+// Keep comments/explanations in English, but public-facing text and domains in Polish.
+export const metadata: Metadata = {
+  title: 'Kalkulator Snu – Widżet',
+  description: 'Osadzany kalkulator snu pomagający zaplanować cykle snu.',
   robots: {
     index: false,   // Don't index this widget page
     follow: true,   // Allow following links
@@ -22,7 +24,7 @@ export const metadata = {
     },
   },
   alternates: {
-    canonical: 'https://mysleepcalculator.net/', // Canonical points to main site
+    canonical: 'https://kalkulatorsnu.com/', // Canonical points to main Polish site
   },
 };
 
@@ -37,14 +39,14 @@ export default function WidgetPage() {
         alignItems: 'center',
         justifyContent: 'center',
         backgroundColor: 'transparent',
-        padding: '2rem 1rem', // ✅ Horizontal spacing on mobile
+        padding: '2rem 1rem', // Horizontal spacing on mobile
         boxSizing: 'border-box',
       }}
     >
       <div
         style={{
           width: '100%',
-          maxWidth: '390px', // ✅ Prevent overflow on small screens
+          maxWidth: '390px', // Prevent overflow on small screens
         }}
       >
         <WidgetClient />
