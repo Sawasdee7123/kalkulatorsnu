@@ -20,8 +20,8 @@ export default function Footer() {
           <div className="footer-col">
             <div className="footer-title">Strona</div>
             <Link href="/" style={footerLink}>Kalkulator</Link>
-            <Link href="/jak-lepiej-spac" style={footerLink}>Jak lepiej spać</Link>
-            <Link href="/dodaj-kalkulator-na-swoja-strone" style={footerLink}>Dodaj kalkulator na swoją stronę</Link>
+            <Link href="/naucz-sie-lepiej-spac" style={footerLink}>Jak lepiej spać</Link>
+            <Link href="/dodaj-kalkulator-snu" style={footerLink}>Dodaj kalkulator na swoją stronę</Link>
             <Link href="/about" style={footerLink}>O nas</Link>
           </div>
           <div className="footer-col">

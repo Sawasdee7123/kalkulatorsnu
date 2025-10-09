@@ -8,8 +8,8 @@ import LanguageSwitcher from './LanguageSwitcher';
 
 const NAV_LINKS = [
   { href: '/', label: 'Kalkulator' },
-  { href: '/jak-lepiej-spac', label: 'Jak lepiej spać' },
-  { href: '/dodaj-kalkulator-na-swoja-strone', label: 'Dodaj kalkulator na swoją stronę' },
+  { href: '/naucz-sie-lepiej-spac', label: 'Jak lepiej spać' },
+  { href: '/dodaj-kalkulator-snu', label: 'Dodaj kalkulator na swoją stronę' },
   { href: '/about', label: 'O nas' },
 ];
 
