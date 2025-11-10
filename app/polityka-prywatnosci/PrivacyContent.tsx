@@ -56,6 +56,14 @@ export default function PrivacyContent() {
           Nie prosimy o podawanie danych osobowych umożliwiających identyfikację użytkownika. Jak większość serwisów, możemy jednak gromadzić anonimowe dane, takie jak adres IP, typ przeglądarki, język oraz odwiedzane podstrony — wyłącznie w celach statystycznych i w celu ulepszania usługi.
         </p>
 
+        <p>
+          <strong>Rozszerzenie Chrome:</strong> Podczas korzystania z oficjalnego rozszerzenia Kalkulatora Snu
+          nie są zbierane, przechowywane ani przesyłane żadne dane osobowe ani identyfikujące użytkownika.
+          Rozszerzenie jedynie wczytuje interfejs kalkulatora z naszych oficjalnych stron internetowych
+          i może lokalnie w przeglądarce zapisać nieosobiste ustawienie języka w celu wygody użytkownika.
+          Dane te nigdy nie opuszczają Twojego urządzenia.
+        </p>
+
         <h2>2. Pliki cookie i podobne technologie</h2>
         <p>
           Używamy własnych plików cookie oraz plików stron trzecich (np. Google Analytics, Google AdSense) do analizy ruchu, wyświetlania spersonalizowanych reklam i poprawy komfortu korzystania z serwisu.
